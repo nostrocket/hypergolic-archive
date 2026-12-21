@@ -357,7 +357,7 @@ export function prepareMeritNoteEvent(args: {
 }) {
 	const tags = [
 		['p', args.merit.Pubkey],
-		['e', args.merit.ID, 'wss://relay.nostrocket.org', 'reply'],
+		['e', args.merit.ID, 'wss://hypergolic.lol', 'reply'],
 		args.merit.RocketTag ? ['a', args.merit.RocketTag] : []
 	];
 	return prepareNostrEvent({

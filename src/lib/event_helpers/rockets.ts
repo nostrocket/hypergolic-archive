@@ -404,7 +404,7 @@ export class Rocket {
 		event.tags.push([
 			'product',
 			`${id}:${price}:${_validAfter}:${maxSales}`,
-			'wss://relay.nostrocket.org',
+			'wss://hypergolic.lol',
 			purchases
 		]);
 		updateIgnitionAndParentTag(event);

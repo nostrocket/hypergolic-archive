@@ -57,7 +57,7 @@ export function buildNoteTree(notes: NDKEvent[]): TreeNote[] {
 export function prepareQuestionNoteEvent(args: { ndk: NDKSvelte; content: string }) {
 	const tags = [
 		['p', HELP_THREAD_ROOT_AUTHOR_PUBKEY],
-		['e', HELP_THREAD_ROOT_EVENT_ID, 'wss://relay.nostrocket.org', 'mention']
+		['e', HELP_THREAD_ROOT_EVENT_ID, 'wss://hypergolic.lol', 'mention']
 	];
 	args.content = `${args.content} #nostrocket ping nostr:npub1mygerccwqpzyh9pvp6pv44rskv40zutkfs38t0hqhkvnwlhagp6s3psn5p`;
 	return prepareNostrEvent({
