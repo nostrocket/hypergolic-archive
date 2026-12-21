@@ -7,11 +7,11 @@ import { browser } from '$app/environment';
 const _ndk = new NDKSvelte({
 	explicitRelayUrls: [
 		'wss://purplepag.es',
-		'wss://relay.nostr.band',
 		'wss://nos.lol',
-		'wss://relay.nostrocket.org',
-		'wss://nostr.mutinywallet.com',
-		'wss://relay.damus.io'
+		'wss://relay.damus.io',
+		'wss://relay.routstr.com',
+		'wss://relay.redsh1ft.com',
+		'wss://hypergolic.lol'
 	],
 	enableOutboxModel: false
 	//clientNip89: "31990:fa984bd7dbb282f07e16e7ae87b26a2a7b9b90b7246a44771f0cf5ae58018f52:1716498133442",

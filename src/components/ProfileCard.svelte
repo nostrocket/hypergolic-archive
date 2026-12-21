@@ -10,10 +10,11 @@
 	const nprofile = nip19.nprofileEncode({
 		pubkey: pubkey,
 		relays: [
-			'wss://relay.nostr.band',
 			'wss://nos.lol',
-			'wss://relay.nostrocket.org',
-			'wss://relay.damus.io'
+			'wss://relay.damus.io',
+			'wss://relay.routstr.com',
+			'wss://relay.redsh1ft.com',
+			'wss://hypergolic.lol'
 		]
 	});
 
